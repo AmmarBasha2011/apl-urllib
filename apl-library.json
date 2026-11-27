@@ -1,0 +1,16 @@
+{
+  "name": "urllib",
+  "version": "1.0.0",
+  "title": "مكتبة urllib للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (urllib).",
+  "entry": "urllib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "urllib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-urllib"
+}
