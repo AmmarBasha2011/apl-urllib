@@ -22,7 +22,14 @@
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
+| `ترميز_الرابط` | `urllib.parse.quote` | دالة |
+| `فك_ترميز_الرابط` | `urllib.parse.unquote` | دالة |
 | `فك_ترميز_الرابط_كامل` | `urllib.parse.unquote_plus` | دالة |
+| `تحليل_الرابط` | `urllib.parse.urlparse` | دالة |
+| `نطاق_الرابط` | `urllib.parse.urlparse` | دالة (اسم بديل) |
+| `بناء_الرابط` | `urllib.parse.urlencode` | دالة |
+| `تحليل_استعلام` | `urllib.parse.parse_qs` | دالة |
+| `حمّل_الرابط` | `urllib.request.urlopen` | دالة |
 
 ## الملفات
 
