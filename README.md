@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة urllib للغة APL
 
 كلمات عربية إضافية للغة APL (urllib).
